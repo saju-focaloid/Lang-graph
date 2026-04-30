@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node src/main5.ts"
+    "dev": "node src/main6.ts"
   },
   "keywords": [],
   "author": "",
@@ -22,6 +22,7 @@
     "langchain": "^1.3.3",
     "ollama": "^0.6.3",
     "openai": "^6.34.0",
+    "readline": "^1.3.0",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.2",
     "zod": "^3.25.76"
